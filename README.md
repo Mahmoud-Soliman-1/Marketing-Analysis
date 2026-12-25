@@ -1,40 +1,25 @@
-# Marketing Analysis Project
+# Marketing Analysis
 
-## Project Overview
-This project demonstrates an end-to-end marketing data analysis workflow using **SQL, Python, and Power BI**. The goal is to extract, process, and visualize marketing data to gain actionable insights into **customer feedback, conversion trends, social media performance, and product ratings**. The analysis helps identify business challenges and opportunities, enabling data-driven decision-making to optimize marketing strategies and enhance customer engagement.
-You can also watch the video titled [Presentation Insights and Recommendation](https://github.com/Mahmoud-Soliman-1/Marketing-Analysis/blob/main/Presentation%20Insights%20and%20Recommendation.m4v) for a more detailed analysis, including insights and recommendations from the data.
+A SQL and Power BI project that tracks campaign conversion, channel engagement, and customer feedback.
 
+## Question
+How did conversion and channel engagement change from 2023 to 2025, and did customer ratings fall with them?
 
+## Data
+The included Power BI file contains an embedded data model for the dashboard. Separate source-table files and row counts are not included; the T-SQL scripts refer to customer journey, customer review, customer, geography, engagement, and product tables. The upstream data source is not documented.
 
-## Business Problems Addressed
-- Limited visibility into marketing campaign performance and ROI.  
-- Difficulty in interpreting customer feedback across multiple channels.  
-- Need for a unified dashboard to track key metrics and support strategic decisions.  
-- Lack of actionable insights from scattered raw data.
+## Method
+The SQL scripts deduplicate customer journeys, standardize stage names and dates, fill missing journey durations with a date-level average, and prepare engagement and product fields. The Power BI report compares conversion by year and month, channel views/clicks/likes, and customer ratings.
 
-## Technologies Used
-- **SQL**: Data extraction, transformation, and aggregation; calculated metrics such as average ratings and conversion metrics.  
-- **Python**: Sentiment analysis to classify customer reviews and feedback as positive, negative, or neutral.  
-- **Power BI**: Creation of interactive dashboards for visualizing KPIs and trends effectively.
+## Findings
+The included presentation reports an overall conversion rate of 9.6%, with the yearly rate moving from 11.6% in 2023 to 8.5% in 2024 and 8.6% in 2025. The dashboard reports an average customer rating of 3.69, with ratings staying stable across the period.
 
-## Project Workflow
-1. **Data Extraction & Transformation (SQL)**  
-   - Pull data from multiple tables and sources.  
-   - Clean and filter data to ensure accuracy.  
-   - Generate calculated fields for metrics like average ratings and conversion rates.
+## Tools
+T-SQL, SQL Server, Power BI Desktop.
 
-2. **Sentiment Analysis (Python)**  
-   - Analyze textual customer reviews.  
-   - Classify feedback to extract actionable insights about customer satisfaction.
+## Open the project
+- [Power BI report](<marketing analysis.pbix>)
+- [Results presentation](<Presentation Insights and Recommendation.m4v>)
+- [SQL scripts](SQL-files/)
 
-3. **Visualization (Power BI)**  
-   - **Overview Dashboard**: High-level summary of marketing KPIs.  
-   - **Conversion Details**: Track conversion rates and trends over time.  
-   - **Social Media Insights**: Monitor engagement and campaign impact.  
-   - **Rating Details**: Visualize average ratings and customer sentiment.
-
-## Key Learnings & Outcomes
-- Integrated multiple data sources into a coherent analytical pipeline.  
-- Applied sentiment analysis to uncover meaningful insights from customer feedback.  
-- Developed interactive dashboards to communicate insights effectively to stakeholders.  
-- Highlighted key marketing KPIs and trends to support data-driven decisions.
+Open the report in Power BI Desktop. Refreshing the SQL work requires the original source tables, which are not included here.
